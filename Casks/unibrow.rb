@@ -1,11 +1,11 @@
 cask "unibrow" do
-  version "0.4.2"
-  sha256 "67744042f372055b5990121634109be0d75c4d384ed6267f2037ffd6ca32e9a3"
+  version "0.4.3"
+  sha256 "3272c29db103449d09fd1a890afda56ea13c70ca22b703a1750f1afbc141c37b"
 
-  url "https://github.com/andriitk/cc-unibrow/releases/download/v#{version}/Unibrow.zip"
+  url "https://github.com/andriitk/unibrow/releases/download/v#{version}/Unibrow.zip"
   name "Unibrow"
   desc "Approve Claude Code permission prompts from the MacBook notch"
-  homepage "https://github.com/andriitk/cc-unibrow"
+  homepage "https://github.com/andriitk/unibrow"
 
   livecheck do
     url :url
