@@ -1,6 +1,6 @@
 cask "unibrow" do
-  version "0.4.0"
-  sha256 "baebc95b5641c29033901441ed14fe7282dc9ab4ae13c6e48b253298e042d0b9"
+  version "0.4.1"
+  sha256 "6fd4bb0fdcfa52e423645fd54de030e47b67e65936d03243999bac82a0a8b845"
 
   url "https://github.com/andriitk/cc-unibrow/releases/download/v#{version}/Unibrow.zip"
   name "Unibrow"
@@ -13,7 +13,7 @@ cask "unibrow" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Unibrow.app"
 
