@@ -1,6 +1,6 @@
 # Homebrew tap for Unibrow
 
-[Unibrow](https://github.com/andriitk/cc-unibrow) shows Claude Code's permission
+[Unibrow](https://github.com/andriitk/unibrow) shows Claude Code's permission
 prompts in the MacBook notch. The app is signed with a Developer ID
 certificate and notarized by Apple.
 
@@ -23,7 +23,7 @@ brew uninstall --cask --zap unibrow    # also its settings
 ## About this repository
 
 `Casks/unibrow.rb` is written by Unibrow's
-[release workflow](https://github.com/andriitk/cc-unibrow/blob/main/.github/workflows/release.yml)
+[release workflow](https://github.com/andriitk/unibrow/blob/main/.github/workflows/release.yml)
 after every signed and notarized release: the version, the download address
 on GitHub Releases and its SHA-256. Nothing else lives here. Please open
-issues in the [Unibrow repository](https://github.com/andriitk/cc-unibrow/issues).
+issues in the [Unibrow repository](https://github.com/andriitk/unibrow/issues).
