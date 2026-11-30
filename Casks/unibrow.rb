@@ -1,6 +1,6 @@
 cask "unibrow" do
-  version "0.4.4"
-  sha256 "dec396796eb89f1d60ff911f768359534c391979a6bd24a248442e533778e21c"
+  version "0.4.5"
+  sha256 "976fee500fa99215a7b03cd76647c3c76637629297baf3b2d555f87268391fab"
 
   url "https://github.com/andriitk/unibrow/releases/download/v#{version}/Unibrow.zip"
   name "Unibrow"
