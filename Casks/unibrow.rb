@@ -1,6 +1,6 @@
 cask "unibrow" do
-  version "0.4.8"
-  sha256 "862e9cc271f13a2a70d8575ca6f03f1d70fe40a82983297e3be840b93372005a"
+  version "0.4.9"
+  sha256 "64738ace885dfe2d0b440d85c69725010129d3f6275030228f122d96ab998982"
 
   url "https://github.com/andriitk/unibrow/releases/download/v#{version}/Unibrow.zip"
   name "Unibrow"
@@ -26,6 +26,7 @@ cask "unibrow" do
             quit:         "dev.andriitk.unibrow"
 
   zap trash: [
+    "~/Library/Application Support/Unibrow",
     "~/Library/Application Support/cc-unibrow",
     "~/Library/Logs/cc-unibrow-bootstrap.log",
     "~/Library/Preferences/dev.andriitk.unibrow.plist",
