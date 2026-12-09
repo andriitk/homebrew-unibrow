@@ -1,6 +1,6 @@
 cask "unibrow" do
-  version "0.4.12"
-  sha256 "ff74e8363f0b5fb3ed800ef270f9ef207f0107b96492393343cfa9a704fb8ceb"
+  version "0.5.0"
+  sha256 "426aeac4ad1ef03d24846ed90ad78ded7180c2cc3e069055fad8266ab96fe40b"
 
   url "https://github.com/andriitk/unibrow/releases/download/v#{version}/Unibrow.zip"
   name "Unibrow"
@@ -16,6 +16,8 @@ cask "unibrow" do
   depends_on macos: :sonoma
 
   app "Unibrow.app"
+  # The unibrow command (docs/CLI.md): Homebrew links the launcher into its bin folder and removes the link again.
+  binary "#{appdir}/Unibrow.app/Contents/Resources/bin/unibrow"
 
   # Takes Unibrow's hooks out of Claude Code's settings before the app goes.
   uninstall early_script: {
@@ -33,9 +35,10 @@ cask "unibrow" do
   ]
 
   caveats <<~EOS
-    Open Unibrow once. It offers to connect Claude Code (it adds its hooks to
-    ~/.claude/settings.json and keeps a copy of the file); after that,
-    permission prompts show in the notch. Uninstalling with Homebrew removes
-    the hooks again.
+    Open Unibrow once, or run "unibrow start" and "unibrow connect". Connect
+    adds its hooks to Claude Code's settings (~/.claude/settings.json, or the
+    folder CLAUDE_CONFIG_DIR names) and keeps a copy of the file; after that,
+    permission prompts show in the notch. "unibrow help" lists the commands.
+    Uninstalling with Homebrew removes the hooks again.
   EOS
 end
