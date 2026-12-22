@@ -1,6 +1,6 @@
 cask "unibrow" do
-  version "1.0.0"
-  sha256 "a362468be094827acb65d9b2243309255c21803112a8f53d3a87db84cdcec83b"
+  version "1.0.1"
+  sha256 "0d8c49e16154a5b5a524d639d7e2ecb5ba66b9daed847e7d71b15400d8923684"
 
   url "https://github.com/andriitk/unibrow/releases/download/v#{version}/Unibrow.zip"
   name "Unibrow"
@@ -19,7 +19,8 @@ cask "unibrow" do
   # The unibrow command (docs/CLI.md): Homebrew links the launcher into its bin folder and removes the link again.
   binary "#{appdir}/Unibrow.app/Contents/Resources/bin/unibrow"
 
-  # Takes Unibrow's hooks out of Claude Code's settings before the app goes.
+  # Takes Unibrow's hooks out of Claude Code's settings before the app goes. Homebrew runs this on upgrades
+  # too: run by Homebrew, disconnect leaves a note and the app's next start connects again.
   uninstall early_script: {
               executable:   "#{appdir}/Unibrow.app/Contents/MacOS/Unibrow",
               args:         ["disconnect"],
@@ -39,6 +40,6 @@ cask "unibrow" do
     adds its hooks to Claude Code's settings (~/.claude/settings.json, or the
     folder CLAUDE_CONFIG_DIR names) and keeps a copy of the file; after that,
     permission prompts show in the notch. "unibrow help" lists the commands.
-    Uninstalling with Homebrew removes the hooks again.
+    Upgrading keeps them; uninstalling with Homebrew removes them again.
   EOS
 end
